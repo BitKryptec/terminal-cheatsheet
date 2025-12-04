@@ -1,0 +1,102 @@
+{
+    "Navigation": [
+        { "cmd": "ls", "desc": "Liste les fichiers du dossier courant." },
+        { "cmd": "ls -la", "desc": "Liste détaillée (avec droits, taille, fichiers cachés)." },
+        { "cmd": "cd ..", "desc": "Remonter d'un dossier." },
+        { "cmd": "cd /", "desc": "Aller à la racine du système." },
+        { "cmd": "pwd", "desc": "Affiche le chemin complet du dossier courant." },
+        { "cmd": "mkdir new-folder", "desc": "Crée un nouveau dossier appelé new-folder." },
+        { "cmd": "rm fichier.txt", "desc": "Supprime un fichier (attention, pas de corbeille)." },
+        { "cmd": "rm -rf test", "desc": "Supprime un dossier test et tout son contenu (dangereux)." },
+        { "cmd": "cp source.txt dest.txt", "desc": "Copie un fichier." },
+        { "cmd": "mv ancien.txt nouveau.txt", "desc": "Renomme/déplace un fichier." },
+        { "cmd": "tree", "desc": "Affiche l'arborescence des dossiers (si installé)." },
+        { "cmd": "open .", "desc": "Ouvre le dossier courant dans le Finder (macOS)." }
+    ],
+    "Gestion des Processus": [
+        { "cmd": "ps aux", "desc": "Liste tous les processus avec détails." },
+        { "cmd": "ps aux | grep node", "desc": "Filtre les processus pour ne voir que ceux liés à node." },
+        { "cmd": "lsof -i :3000", "desc": "Montre quel processus utilise le port 3000." },
+        { "cmd": "kill 12345", "desc": "Demande l'arrêt propre du processus 12345." },
+        { "cmd": "kill -9 12345", "desc": "Force l'arrêt du processus 12345 (SIGKILL)." },
+        { "cmd": "top", "desc": "Affiche les processus en temps réel (Unix)." },
+        { "cmd": "htop", "desc": "Version améliorée de top (si installé)." },
+        { "cmd": "pkill -f node", "desc": "Tuer tous les processus dont la commande contient 'node'." },
+        { "cmd": "pkill -f npm", "desc": "Tuer tous les processus npm." },
+        { "cmd": "uptime", "desc": "Affiche depuis combien de temps la machine tourne." }
+    ],
+    "Git": [
+        { "cmd": "git status", "desc": "Montre les fichiers modifiés, suivis, non suivis." },
+        { "cmd": "git init", "desc": "Initialise Git pour le repertoire" },
+        { "cmd": "git add .", "desc": "Ajoute tous les changements à la zone de staging." },
+        { "cmd": "echo 'node_modules/' > .gitignore", "desc": "Ajouter un .gitignore" },
+        { "cmd": "git commit -m \"message\"", "desc": "Crée un commit avec un message." },
+        { "cmd": "git push", "desc": "Envoie les commits locaux vers le dépôt distant." },
+        { "cmd": "git pull", "desc": "Récupère et fusionne les modifications du dépôt distant." },
+        { "cmd": "git log --oneline --graph --all", "desc": "Affiche l'historique des commits de manière compacte." },
+        { "cmd": "git checkout -b feature/branch", "desc": "Crée et change vers une nouvelle branche." },
+        { "cmd": "git branch", "desc": "Liste les branches locales." },
+        { "cmd": "git diff", "desc": "Affiche les différences non commitées." },
+        { "cmd": "git stash", "desc": "Met de côté les changements en cours sans les commiter." }
+    ],
+    "Docker": [
+        { "cmd": "docker ps", "desc": "Liste les conteneurs en cours d'exécution." },
+        { "cmd": "docker ps -a", "desc": "Liste tous les conteneurs, même stoppés." },
+        { "cmd": "docker images", "desc": "Liste les images Docker disponibles localement." },
+        { "cmd": "docker compose up -d", "desc": "Lance les services définis dans docker-compose en mode détaché." },
+        { "cmd": "docker compose down", "desc": "Arrête et supprime les conteneurs/ réseaux gérés par compose." },
+        { "cmd": "docker logs my-container", "desc": "Affiche les logs du conteneur my-container." },
+        { "cmd": "docker exec -it my-container bash", "desc": "Ouvre un shell interactif dans le conteneur." },
+        { "cmd": "docker stop my-container", "desc": "Stoppe un conteneur en cours." },
+        { "cmd": "docker rm my-container", "desc": "Supprime un conteneur stoppé." },
+        { "cmd": "docker rmi my-image", "desc": "Supprime une image Docker." }
+    ],
+    "Node / NPM": [
+        { "cmd": "node -v", "desc": "Affiche la version de Node.js installée." },
+        { "cmd": "npm -v", "desc": "Affiche la version de npm." },
+        { "cmd": "npm install", "desc": "Installe les dépendances du projet courant." },
+        { "cmd": "npm run dev", "desc": "Lance le script dev défini dans package.json." },
+        { "cmd": "npm run start", "desc": "Lance le script start (souvent serveur de prod)." },
+        { "cmd": "npm list -g --depth=0", "desc": "Liste les paquets npm installés globalement." },
+        { "cmd": "npx kill-port 3000", "desc": "Tue le process qui occupe le port 3000." },
+        { "cmd": "npx eslint .", "desc": "Lance ESLint sur tout le projet (si configuré)." },
+        { "cmd": "npx prisma migrate dev", "desc": "Applique les migrations Prisma (si utilisé)." },
+        { "cmd": "node server.js", "desc": "Lance un script Node localement." }
+    ],
+    "Réseau / HTTP": [
+        { "cmd": "ifconfig", "desc": "Affiche les interfaces réseau (macOS/Linux)." },
+        { "cmd": "ip a", "desc": "Affiche les interfaces réseau (Linux moderne)." },
+        { "cmd": "ping google.com", "desc": "Teste la connectivité vers google.com." },
+        { "cmd": "curl http://localhost:3000", "desc": "Effectue une requête HTTP simple sur le port 3000." },
+        { "cmd": "curl -X POST http://localhost:3000/api", "desc": "Exemple de requête POST basique." },
+        { "cmd": "netstat -tulpn", "desc": "Liste les ports en écoute (Linux)." },
+        { "cmd": "lsof -iTCP -sTCP:LISTEN", "desc": "Liste les ports TCP en écoute (macOS)." },
+        { "cmd": "traceroute google.com", "desc": "Affiche le chemin réseau vers google.com." },
+        { "cmd": "nslookup google.com", "desc": "Résolution DNS pour un domaine." },
+        { "cmd": "dig google.com", "desc": "Requête DNS détaillée (si dig est installé)." }
+    ],
+    "Système / Utilitaires": [
+        { "cmd": "df -h", "desc": "Affiche l'espace disque disponible." },
+        { "cmd": "du -sh .", "desc": "Taille totale du dossier courant." },
+        { "cmd": "free -h", "desc": "Affiche l'utilisation de la RAM (Linux)." },
+        { "cmd": "uname -a", "desc": "Affiche des infos sur le noyau et le système." },
+        { "cmd": "whoami", "desc": "Affiche l'utilisateur courant." },
+        { "cmd": "history", "desc": "Affiche l'historique des commandes (shell)." },
+        { "cmd": "clear", "desc": "Nettoie l'écran du terminal (shell)." },
+        { "cmd": "alias ll='ls -la'", "desc": "Crée un alias ll pour ls -la." },
+        { "cmd": "cat fichier.txt", "desc": "Affiche le contenu d'un fichier." },
+        { "cmd": "tail -f fichier.log", "desc": "Suis en direct la fin d'un fichier de log." }
+    ],
+    "DevOps / Process longs": [
+        { "cmd": "pm2 list", "desc": "Liste les process gérés par PM2." },
+        { "cmd": "pm2 start app.js --name my-app", "desc": "Lance app.js sous PM2, nommé my-app." },
+        { "cmd": "pm2 restart my-app", "desc": "Redémarre le process my-app sous PM2." },
+        { "cmd": "pm2 logs my-app", "desc": "Affiche les logs du process my-app." },
+        { "cmd": "pm2 stop my-app", "desc": "Stoppe un process PM2." },
+        { "cmd": "systemctl status nginx", "desc": "Etat du service nginx (Linux systemd)." },
+        { "cmd": "journalctl -u nginx -f", "desc": "Logs en temps réel pour le service nginx." },
+        { "cmd": "crontab -e", "desc": "Edite les tâches cron de l'utilisateur courant." },
+        { "cmd": "ssh user@host", "desc": "Se connecte à un serveur distant via SSH." },
+        { "cmd": "scp file user@host:/chemin", "desc": "Copie un fichier vers un serveur distant via SSH." }
+    ]
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Terminal Cheatsheet + Console</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div id="page">
+
+        <h1>💻 Terminal Cheatsheet</h1>
+
+        <!-- Terminal fixé à droite -->
+        <div id="fixed-terminal">
+            <div id="terminal-header">
+                <h2>Terminal intégré</h2>
+                <button id="clear-btn" type="button">Clear</button>
+            </div>
+
+            <div id="terminal-output"></div>
+
+            <div id="input-box">
+                <input id="command-input" placeholder="Tape une commande, puis Entrée ou bouton Exécuter..." />
+                <button id="run-btn">Exécuter</button>
+            </div>
+        </div>
+
+        <!-- Bloc recherche -->
+        <div id="search">
+            <div id="search-inner">
+                <h2>🔍 Recherche</h2>
+                <input id="search-input" placeholder="Ex: docker, kill, npm run dev..." />
+            </div>
+        </div>
+
+        <!-- Separator -->
+        <div style="width:100%"><hr class="sep" /></div>
+
+        <!-- Cheatsheet -->
+        <div id="cheatsheet"></div>
+
+        <!-- Separator -->
+        <div style="width:100%"><hr class="sep" /></div>
+
+        <!-- Bloc ajout de commande -->
+        <div id="add-command">
+            <h2>➕ Ajouter une commande</h2>
+            <div id="top-controls-inner">
+                
+                <div class="control-block">
+                    <form id="add-command-form">
+                        <label>Commande
+                            <input id="new-cmd" placeholder="Ex: pm2 list" required />
+                        </label>
+                        <label>Description
+                            <textarea id="new-desc" rows="2" placeholder="Que fait cette commande ?"
+                                required></textarea>
+                        </label>
+                        <label>Catégorie
+                            <select id="new-category" required></select>
+                        </label>
+                        <button type="submit">Ajouter</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JS ici -->
+    <script src="app.js"></script>
+</body>
+
+</html>
